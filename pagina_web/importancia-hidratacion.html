@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importancia de la Hidratación | Nutrióloga Yohanna Cárdenas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#F8F3F3',
+              100: '#F1E7E7',
+              200: '#D8C4C4',
+              300: '#C29D9D',  // Color principal
+              400: '#B28686',
+              500: '#A16F6F',
+              600: '#8A5858',
+              700: '#734141',
+              800: '#5C2A2A',
+              900: '#451313'
+            },
+            secondary: {
+              100: '#E7E3E1',
+              200: '#CFC7C3',
+              300: '#B7ABA5',
+              400: '#9F8F87',
+              500: '#877369',  // Color complementario
+              600: '#6F5A51',
+              700: '#574139',
+              800: '#3F2821',
+              900: '#270F09'
+            },
+            accent: {
+              100: '#F0E9E9',
+              200: '#E1D3D3',
+              300: '#D2BDBD',
+              400: '#C3A7A7',
+              500: '#B49191',  // Color acento
+              600: '#9D7A7A',
+              700: '#866363',
+              800: '#6F4C4C',
+              900: '#583535'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
+      color: #C29D9D;
+    }
+    .prose :where(ol > li):not(:where([class~="not-prose"] *))::marker {
+      color: #C29D9D;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white pt-24">
+
+  <!-- Encabezado -->
+  <header class="bg-primary-500 fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center py-4 px-4 md:px-8">
+      <div class="flex items-center space-x-3">
+        <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+        <h1 class="text-white text-lg md:text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h1>
+      </div>
+      <nav class="hidden md:flex space-x-6 text-white font-semibold">
+        <a href="index.html#servicios" class="hover:opacity-80 transition">Servicios</a>
+        <a href="index.html#sobre-mi" class="hover:opacity-80 transition">Sobre mí</a>
+        <a href="index.html#blog" class="hover:opacity-80 transition">Consejos</a>
+        <a href="index.html#testimonios" class="hover:opacity-80 transition">Testimonios</a>
+        <a href="index.html#contacto" class="hover:opacity-80 transition">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-white">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-primary-600">
+      <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
+        <a href="index.html#servicios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Servicios</a>
+        <a href="index.html#sobre-mi" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Sobre mí</a>
+        <a href="index.html#blog" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Consejos</a>
+        <a href="index.html#testimonios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Testimonios</a>
+        <a href="index.html#contacto" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido del artículo -->
+  <article class="container mx-auto px-6 py-12 max-w-4xl">
+    <div class="mb-8">
+      <a href="index.html#blog" class="text-primary-500 hover:underline flex items-center">
+        <i class="fas fa-arrow-left mr-2"></i> Volver a consejos
+      </a>
+    </div>
+    
+    <h1 class="text-3xl md:text-4xl font-bold text-primary-700 mb-6">La Importancia de la Hidratación para tu Salud</h1>
+    
+    <div class="bg-primary-100 p-4 rounded-lg mb-6 border border-primary-300">
+      <p class="text-primary-700"><i class="fas fa-clock text-primary-500 mr-2"></i> Tiempo de lectura: 6 minutos</p>
+    </div>
+    
+    <img src="imagenes/hidratacion.png" alt="Mujer bebiendo agua" class="w-full rounded-lg shadow-lg mb-8">
+    
+    <div class="prose max-w-none">
+      <p class="text-lg text-gray-700 mb-6">Mantener una adecuada hidratación es fundamental para el correcto funcionamiento de nuestro organismo. El agua representa alrededor del 60% del peso corporal en adultos y participa en prácticamente todas las funciones fisiológicas. Descubre por qué es tan importante y cómo mantenerte bien hidratado.</p>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">¿Por qué es tan importante el agua para nuestro cuerpo?</h2>
+      
+      <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-primary-100 p-4 rounded-lg border-l-4 border-primary-500">
+          <h3 class="font-bold text-primary-700 mb-2"><i class="fas fa-brain text-primary-500 mr-2"></i> Función cognitiva</h3>
+          <p class="text-gray-700">Una deshidratación del 2% puede reducir la concentración, memoria a corto plazo y capacidad de atención.</p>
+        </div>
+        <div class="bg-primary-100 p-4 rounded-lg border-l-4 border-primary-500">
+          <h3 class="font-bold text-primary-700 mb-2"><i class="fas fa-heartbeat text-primary-500 mr-2"></i> Salud cardiovascular</h3>
+          <p class="text-gray-700">El agua ayuda a mantener el volumen sanguíneo y la presión arterial adecuados.</p>
+        </div>
+        <div class="bg-primary-100 p-4 rounded-lg border-l-4 border-primary-500">
+          <h3 class="font-bold text-primary-700 mb-2"><i class="fas fa-temperature-low text-primary-500 mr-2"></i> Regulación térmica</h3>
+          <p class="text-gray-700">El sudor es el mecanismo principal para regular la temperatura corporal.</p>
+        </div>
+        <div class="bg-primary-100 p-4 rounded-lg border-l-4 border-primary-500">
+          <h3 class="font-bold text-primary-700 mb-2"><i class="fas fa-filter text-primary-500 mr-2"></i> Eliminación de toxinas</h3>
+          <p class="text-gray-700">El agua es esencial para la función renal y la eliminación de desechos metabólicos.</p>
+        </div>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Señales de deshidratación que no debes ignorar</h2>
+      
+      <ul class="list-disc pl-6 mb-6 text-gray-700 space-y-2">
+        <li><span class="font-semibold">Sed:</span> Cuando sientes sed, ya estás comenzando a deshidratarte.</li>
+        <li><span class="font-semibold">Orina oscura:</span> La orina debe ser de color amarillo claro.</li>
+        <li><span class="font-semibold">Fatiga o mareos:</span> La falta de agua reduce el volumen sanguíneo.</li>
+        <li><span class="font-semibold">Dolores de cabeza:</span> El cerebro es muy sensible a los cambios de hidratación.</li>
+        <li><span class="font-semibold">Piel seca o labios agrietados:</span> Signos de deshidratación crónica.</li>
+        <li><span class="font-semibold">Estreñimiento:</span> El agua es necesaria para un tránsito intestinal adecuado.</li>
+      </ul>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">¿Cuánta agua necesitas realmente?</h2>
+      
+      <p class="text-gray-700 mb-4">La recomendación general es de 2 a 3 litros diarios (8-12 vasos), pero esto puede variar según:</p>
+      
+      <div class="bg-primary-100 p-4 rounded-lg mb-6">
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li><span class="font-semibold">Peso corporal:</span> 30-35 ml por kg de peso (ej. 70 kg = 2.1-2.45 L/día)</li>
+          <li><span class="font-semibold">Nivel de actividad física:</span> Añade 500 ml por cada hora de ejercicio</li>
+          <li><span class="font-semibold">Clima:</span> En climas cálidos o secos necesitas más líquido</li>
+          <li><span class="font-semibold">Estado de salud:</span> Fiebre, diarrea o vómitos aumentan las necesidades</li>
+          <li><span class="font-semibold">Embarazo/lactancia:</span> Se recomienda aumentar la ingesta en 300-700 ml/día</li>
+        </ul>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Consejos para mantenerte hidratado</h2>
+      
+      <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">1</span>
+            Empieza el día con agua
+          </h3>
+          <p class="text-gray-700">Bebe 1-2 vasos de agua al despertar para rehidratarte después del ayuno nocturno.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">2</span>
+            Lleva una botella contigo
+          </h3>
+          <p class="text-gray-700">Tener agua visible te recordará beber durante el día. Elige una botella reutilizable.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">3</span>
+            Alternativas saludables
+          </h3>
+          <p class="text-gray-700">Infusiones, aguas saborizadas con frutas o hierbas, y caldos bajos en sodio.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">4</span>
+            Alimentos ricos en agua
+          </h3>
+          <p class="text-gray-700">Incluye frutas (sandía, melón, naranjas) y verduras (pepino, lechuga, apio) en tu dieta.</p>
+        </div>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Mitos sobre la hidratación</h2>
+      
+      <div class="bg-primary-50 p-4 rounded-lg mb-6">
+        <div class="mb-4 pb-4 border-b border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-2">"El café deshidrata"</h3>
+          <p class="text-gray-700">Aunque la cafeína tiene efecto diurético, el agua contenida en el café contribuye a la hidratación. Sin embargo, no debe ser tu principal fuente de líquidos.</p>
+        </div>
+        <div class="mb-4 pb-4 border-b border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-2">"Debes beber 8 vasos exactos"</h3>
+          <p class="text-gray-700">Las necesidades varían según cada persona. Observa el color de tu orina como mejor indicador.</p>
+        </div>
+        <div>
+          <h3 class="font-bold text-primary-700 mb-2">"Solo el agua hidrata"</h3>
+          <p class="text-gray-700">Otros líquidos y alimentos también contribuyen. Las sopas, infusiones, frutas y verduras son excelentes fuentes.</p>
+        </div>
+      </div>
+      
+      <div class="bg-gradient-to-r from-primary-400 to-primary-500 text-white p-6 rounded-lg shadow-lg mt-8">
+        <h3 class="text-xl font-bold mb-3">¿Necesitas un plan de hidratación personalizado?</h3>
+        <p class="mb-4">Los atletas, personas con condiciones médicas especiales o quienes toman ciertos medicamentos pueden tener necesidades de hidratación diferentes. Agenda una consulta para recibir recomendaciones específicas para tu caso.</p>
+        <a href="https://wa.me/526634109708" target="_blank" class="inline-block bg-white text-primary-500 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition">
+          <i class="fas fa-calendar-alt mr-2"></i> Agendar consulta
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="bg-primary-700 text-white py-8">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center space-x-3">
+            <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+            <h2 class="text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h2>
+          </div>
+          <p class="mt-2 text-sm text-primary-200">Nutrición personalizada para una vida saludable</p>
+        </div>
+        
+        <div class="flex space-x-6 mb-6 md:mb-0">
+          <a href="https://www.facebook.com/profile.php?id=61563150951817" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/yoha_vida_saludable/" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/5266341097086" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="border-t border-primary-600 mt-6 pt-6 text-center">
+        <p class="text-xs text-primary-200">© 2025 Nutrióloga Yohanna Cárdenas Rocha. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/526634109708" target="_blank" class="fixed bottom-6 right-6 bg-primary-500 rounded-full p-4 shadow-xl hover:bg-primary-600 transition transform hover:scale-110">
+    <i class="fab fa-whatsapp text-white text-3xl"></i>
+    <span class="absolute -top-2 -right-2 bg-accent-500 text-white text-xs font-bold px-2 py-1 rounded-full">¡Hola!</span>
+  </a>
+
+  <!-- Script para menú móvil -->
+  <script>
+    // Menú móvil
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

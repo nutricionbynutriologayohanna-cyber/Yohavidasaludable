@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía para el Supermercado Saludable | Nutrióloga Yohanna Cárdenas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#F8F3F3',
+              100: '#F1E7E7',
+              200: '#D8C4C4',
+              300: '#C29D9D',  // Color principal
+              400: '#B28686',
+              500: '#A16F6F',
+              600: '#8A5858',
+              700: '#734141',
+              800: '#5C2A2A',
+              900: '#451313'
+            },
+            secondary: {
+              100: '#E7E3E1',
+              200: '#CFC7C3',
+              300: '#B7ABA5',
+              400: '#9F8F87',
+              500: '#877369',  // Color complementario
+              600: '#6F5A51',
+              700: '#574139',
+              800: '#3F2821',
+              900: '#270F09'
+            },
+            accent: {
+              100: '#F0E9E9',
+              200: '#E1D3D3',
+              300: '#D2BDBD',
+              400: '#C3A7A7',
+              500: '#B49191',  // Color acento
+              600: '#9D7A7A',
+              700: '#866363',
+              800: '#6F4C4C',
+              900: '#583535'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .prose :where(ul > li):not(:where([class~="not-prose"] *))::marker {
+      color: #C29D9D;
+    }
+    .prose :where(ol > li):not(:where([class~="not-prose"] *))::marker {
+      color: #C29D9D;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white pt-24">
+
+  <!-- Encabezado -->
+  <header class="bg-primary-500 fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center py-4 px-4 md:px-8">
+      <div class="flex items-center space-x-3">
+        <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+        <h1 class="text-white text-lg md:text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h1>
+      </div>
+      <nav class="hidden md:flex space-x-6 text-white font-semibold">
+        <a href="index.html#servicios" class="hover:opacity-80 transition">Servicios</a>
+        <a href="index.html#sobre-mi" class="hover:opacity-80 transition">Sobre mí</a>
+        <a href="index.html#blog" class="hover:opacity-80 transition">Consejos</a>
+        <a href="index.html#testimonios" class="hover:opacity-80 transition">Testimonios</a>
+        <a href="index.html#contacto" class="hover:opacity-80 transition">Contacto</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden text-white">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-primary-600">
+      <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
+        <a href="index.html#servicios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Servicios</a>
+        <a href="index.html#sobre-mi" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Sobre mí</a>
+        <a href="index.html#blog" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Consejos</a>
+        <a href="index.html#testimonios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Testimonios</a>
+        <a href="index.html#contacto" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenido del artículo -->
+  <article class="container mx-auto px-6 py-12 max-w-4xl">
+    <div class="mb-8">
+      <a href="index.html#blog" class="text-primary-500 hover:underline flex items-center">
+        <i class="fas fa-arrow-left mr-2"></i> Volver a consejos
+      </a>
+    </div>
+    
+    <h1 class="text-3xl md:text-4xl font-bold text-primary-700 mb-6">Guía para el Supermercado Saludable: Compra Inteligente</h1>
+    
+    <div class="bg-primary-100 p-4 rounded-lg mb-6 border border-primary-300">
+      <p class="text-primary-700"><i class="fas fa-clock text-primary-500 mr-2"></i> Tiempo de lectura: 7 minutos</p>
+    </div>
+    
+    <img src="imagenes/carritosuper.png" alt="Carrito de supermercado con alimentos saludables" class="w-full rounded-lg shadow-lg mb-8">
+    
+    <div class="prose max-w-none">
+      <p class="text-lg text-gray-700 mb-6">Hacer las compras de manera inteligente es el primer paso hacia una alimentación saludable. Esta guía te ayudará a navegar por los pasillos del supermercado eligiendo los mejores alimentos para tu salud y bienestar.</p>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Preparación antes de ir al supermercado</h2>
+      
+      <div class="grid md:grid-cols-2 gap-6 mb-8">
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">1</span>
+            Haz una lista organizada
+          </h3>
+          <p class="text-gray-700">Organiza tu lista por secciones (frutas/verduras, lácteos, granos, etc.) para evitar pasillos innecesarios y compras impulsivas.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">2</span>
+            Nunca vayas con hambre
+          </h3>
+          <p class="text-gray-700">Está comprobado que compramos más alimentos poco saludables cuando tenemos hambre.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">3</span>
+            Revisa tu alacena
+          </h3>
+          <p class="text-gray-700">Antes de salir, verifica qué tienes y qué realmente necesitas para evitar duplicados.</p>
+        </div>
+        <div class="bg-white p-4 rounded-lg shadow border border-primary-200">
+          <h3 class="font-bold text-primary-700 mb-3 flex items-center">
+            <span class="bg-primary-500 text-white rounded-full w-6 h-6 flex items-center justify-center mr-3">4</span>
+            Planifica tus comidas
+          </h3>
+          <p class="text-gray-700">Piensa en 3-4 cenas saludables para la semana y compra los ingredientes necesarios.</p>
+        </div>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Estrategias por sección del supermercado</h2>
+      
+      <h3 class="text-xl font-bold text-primary-500 mt-6 mb-3 flex items-center">
+        <i class="fas fa-apple-alt text-primary-400 mr-3"></i> Frutas y Verduras
+      </h3>
+      <div class="bg-primary-50 p-4 rounded-lg mb-4">
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li><span class="font-semibold">Prioriza lo fresco:</span> Llena la mitad de tu carrito con variedad de colores.</li>
+          <li><span class="font-semibold">Compra de temporada:</span> Son más económicas y nutritivas.</li>
+          <li><span class="font-semibold">No descartes congelados:</span> Las verduras congeladas conservan nutrientes y son prácticas.</li>
+          <li><span class="font-semibold">Lava bien:</span> Aunque digan "prelavadas", vuelve a lavarlas en casa.</li>
+        </ul>
+      </div>
+      
+      <h3 class="text-xl font-bold text-primary-500 mt-6 mb-3 flex items-center">
+        <i class="fas fa-bread-slice text-primary-400 mr-3"></i> Panadería y Granos
+      </h3>
+      <div class="bg-primary-50 p-4 rounded-lg mb-4">
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li><span class="font-semibold">Elige granos integrales:</span> Busca "100% integral" como primer ingrediente.</li>
+          <li><span class="font-semibold">Evita harinas refinadas:</span> Pan blanco, pastas blancas, arroz blanco.</li>
+          <li><span class="font-semibold">Prueba alternativas:</span> Quinoa, arroz integral, trigo sarraceno, cebada.</li>
+          <li><span class="font-semibold">Cuidado con los falsos saludables:</span> Muchos panes "multigrano" no son integrales.</li>
+        </ul>
+      </div>
+      
+      <h3 class="text-xl font-bold text-primary-500 mt-6 mb-3 flex items-center">
+        <i class="fas fa-drumstick-bite text-primary-400 mr-3"></i> Carnes y Proteínas
+      </h3>
+      <div class="bg-primary-50 p-4 rounded-lg mb-4">
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li><span class="font-semibold">Prefiere cortes magros:</span> Pechuga de pollo, lomo de cerdo, filete de res.</li>
+          <li><span class="font-semibold">Incluye pescado:</span> Al menos 2 veces por semana, especialmente azules (salmón, atún).</li>
+          <li><span class="font-semibold">Alternativas vegetales:</span> Legumbres (lentejas, garbanzos), tofu, tempeh.</li>
+          <li><span class="font-semibold">Evita procesados:</span> Salchichas, nuggets, embutidos altos en sodio y conservantes.</li>
+        </ul>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Cómo leer las etiquetas nutricionales</h2>
+      
+      <div class="bg-white p-6 rounded-lg shadow border border-primary-300 mb-6">
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="flex-1">
+            <h3 class="font-bold text-primary-700 mb-3">Qué buscar:</h3>
+            <ul class="list-disc pl-6 text-gray-700 space-y-2">
+              <li><span class="font-semibold">Lista corta de ingredientes:</span> Menos es más en alimentos saludables.</li>
+              <li><span class="font-semibold">Ingredientes reconocibles:</span> Si no sabes qué es, probablemente no sea bueno.</li>
+              <li><span class="font-semibold">Azúcares añadidos:</span> Evita jarabes, maltodextrina, jugo de caña evaporado.</li>
+              <li><span class="font-semibold">Grasas saludables:</span> Aceites de oliva, aguacate, coco en lugar de grasas hidrogenadas.</li>
+            </ul>
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-primary-700 mb-3">Qué evitar:</h3>
+            <ul class="list-disc pl-6 text-gray-700 space-y-2">
+              <li><span class="font-semibold">Más de 5g de azúcar por porción</span> (excepto en frutas naturales)</li>
+              <li><span class="font-semibold">Más de 140mg de sodio por porción</span></li>
+              <li><span class="font-semibold">Grasas trans</span> o "parcialmente hidrogenadas"</li>
+              <li><span class="font-semibold">Colorantes y conservantes artificiales</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <h2 class="text-2xl font-bold text-primary-600 mt-8 mb-4">Alimentos que parecen saludables pero no lo son</h2>
+      
+      <div class="grid md:grid-cols-2 gap-4 mb-8">
+        <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+          <h3 class="font-bold text-red-700 mb-2">Barras de granola</h3>
+          <p class="text-gray-700">Muchas son altas en azúcar y jarabes, equivalentes a una barra de caramelo.</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+          <h3 class="font-bold text-red-700 mb-2">Yogures saborizados</h3>
+          <p class="text-gray-700">Pueden contener hasta 6 cucharaditas de azúcar por envase.</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+          <h3 class="font-bold text-red-700 mb-2">Jugos "naturales"</h3>
+          <p class="text-gray-700">Aunque sean 100% fruta, carecen de fibra y concentran azúcares.</p>
+        </div>
+        <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
+          <h3 class="font-bold text-red-700 mb-2">Productos "light" o "bajo en grasa"</h3>
+          <p class="text-gray-700">Suelen compensar con más azúcar o sodio para mantener el sabor.</p>
+        </div>
+      </div>
+      
+      <div class="bg-gradient-to-r from-primary-400 to-primary-500 text-white p-6 rounded-lg shadow-lg mt-8">
+        <h3 class="text-xl font-bold mb-3">¿Necesitas un plan de alimentación personalizado?</h3>
+        <p class="mb-4">Cada persona tiene necesidades nutricionales diferentes. Agenda una consulta para recibir una lista de compras adaptada a tus gustos, requerimientos y presupuesto.</p>
+        <a href="https://wa.me/5266341097086" target="_blank" class="inline-block bg-white text-primary-500 px-6 py-2 rounded-lg font-semibold hover:bg-gray-100 transition">
+          <i class="fas fa-calendar-alt mr-2"></i> Agendar consulta
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="bg-primary-700 text-white py-8">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center space-x-3">
+            <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+            <h2 class="text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h2>
+          </div>
+          <p class="mt-2 text-sm text-primary-200">Nutrición personalizada para una vida saludable</p>
+        </div>
+        
+        <div class="flex space-x-6 mb-6 md:mb-0">
+          <a href="https://www.facebook.com/profile.php?id=61563150951817" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/yoha_vida_saludable/" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/526634109708" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="border-t border-primary-600 mt-6 pt-6 text-center">
+        <p class="text-xs text-primary-200">© 2025 Nutrióloga Yohanna Cárdenas Rocha. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/526634109708" target="_blank" class="fixed bottom-6 right-6 bg-primary-500 rounded-full p-4 shadow-xl hover:bg-primary-600 transition transform hover:scale-110">
+    <i class="fab fa-whatsapp text-white text-3xl"></i>
+    <span class="absolute -top-2 -right-2 bg-accent-500 text-white text-xs font-bold px-2 py-1 rounded-full">¡Hola!</span>
+  </a>
+
+  <!-- Script para menú móvil -->
+  <script>
+    // Menú móvil
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

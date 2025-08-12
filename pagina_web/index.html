@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nutrióloga en México. Planes alimenticios personalizados, consultas online y presenciales para mejorar tu salud, energía y peso.">
+  <meta name="keywords" content="nutrióloga, nutrición, planes alimenticios, dieta saludable, perder peso, nutricionista en México, consulta nutricional online">
+  <meta property="og:title" content="Nutrióloga Yohanna Cárdenas - Planes de alimentación personalizados">
+  <meta property="og:description" content="Nutrióloga certificada con planes alimenticios personalizados para mejorar tu salud y bienestar.">
+  <meta property="og:image" content="https://tudominio.com/imagenes/og-image.jpg">
+  <title>Nutrióloga Yohanna Cárdenas Rocha | Especialista en Nutrición</title>
+  <link rel="icon" href="imagenes/favicon.ico" type="image/x-icon">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#F8F3F3',
+              100: '#F1E7E7',
+              200: '#D8C4C4',
+              300: '#C29D9D',  // Color principal
+              400: '#B28686',
+              500: '#A16F6F',
+              600: '#8A5858',
+              700: '#734141',
+              800: '#5C2A2A',
+              900: '#451313'
+            },
+            secondary: {
+              100: '#E7E3E1',
+              200: '#CFC7C3',
+              300: '#B7ABA5',
+              400: '#9F8F87',
+              500: '#877369',  // Color complementario
+              600: '#6F5A51',
+              700: '#574139',
+              800: '#3F2821',
+              900: '#270F09'
+            },
+            accent: {
+              100: '#F0E9E9',
+              200: '#E1D3D3',
+              300: '#D2BDBD',
+              400: '#C3A7A7',
+              500: '#B49191',  // Color acento
+              600: '#9D7A7A',
+              700: '#866363',
+              800: '#6F4C4C',
+              900: '#583535'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    @media (max-width: 768px) {
+      .hero-image {
+        max-height: 300px;
+      }
+      .testimonial-card {
+        margin-bottom: 1.5rem;
+      }
+    }
+    .mobile-menu {
+      transition: all 0.3s ease;
+    }
+    body {
+      scroll-behavior: smooth;
+    }
+    #hero-carousel {
+      display: flex;
+      width: 100%;
+      height: 100%;
+    }
+    #hero-carousel div {
+      min-width: 100%;
+      transition: opacity 0.5s ease;
+    }
+    .hero-image {
+      max-height: 400px;
+      object-fit: cover;
+      width: 100%;
+    }
+    @media (max-width: 768px) {
+      .hero-image {
+        max-height: 300px;
+      }
+    }
+    .map-container {
+      position: relative;
+      overflow: hidden;
+      padding-top: 56.25%; /* Proporción 16:9 */
+    }
+    .map-iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- Encabezado -->
+  <header class="bg-primary-500 fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center py-4 px-4 md:px-8">
+      <!-- Logo y título -->
+      <div class="flex items-center space-x-3">
+        <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+        <h1 class="text-white text-lg md:text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h1>
+      </div>
+      <!-- Menú desktop -->
+      <nav class="hidden md:flex space-x-6 text-white font-semibold">
+        <a href="#servicios" class="hover:opacity-80 transition">Servicios</a>
+        <a href="#sobre-mi" class="hover:opacity-80 transition">Sobre mí</a>
+        <a href="#blog" class="hover:opacity-80 transition">Consejos</a>
+        <a href="#testimonios" class="hover:opacity-80 transition">Testimonios</a>
+        <a href="#contacto" class="hover:opacity-80 transition">Contacto</a>
+      </nav>
+      <!-- Botón menú móvil -->
+      <button id="menu-btn" class="md:hidden text-white">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="mobile-menu hidden md:hidden bg-primary-600">
+      <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
+        <a href="#servicios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Servicios</a>
+        <a href="#sobre-mi" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Sobre mí</a>
+        <a href="#blog" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Consejos</a>
+        <a href="#testimonios" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Testimonios</a>
+        <a href="#contacto" class="text-white py-2 hover:bg-primary-400 px-3 rounded transition">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero con Carrusel -->
+  <section class="pt-24 md:pt-32 pb-12 bg-primary-100">
+    <div class="container mx-auto flex flex-col md:flex-row items-center px-6">
+      <div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary-700 mb-4">Transforma tu salud y energía con planes de alimentación hechos para ti</h2>
+        <p class="text-lg text-gray-700 mb-6">Logra tus metas de peso y bienestar sin dietas extremas, con un acompañamiento profesional y humano.</p>
+        <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-3 sm:space-y-0 sm:space-x-4">
+          <a href="https://wa.me/526634109708" target="_blank" class="bg-primary-300 text-white px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-primary-400 transition">
+            📅 Agenda tu consulta
+          </a>
+          <a href="#servicios" class="border-2 border-primary-300 text-primary-500 px-6 py-3 rounded-lg text-lg font-semibold hover:bg-primary-50 transition">
+            Conoce mis servicios
+          </a>
+        </div>
+      </div>
+      
+      <!-- Carrusel de Imágenes -->
+      <div class="md:w-1/2 mt-8 md:mt-0 relative overflow-hidden rounded-lg shadow-xl">
+        <div id="hero-carousel" class="flex transition-transform duration-500 ease-in-out">
+          <!-- Imagen 1 -->
+          <div class="w-full flex-shrink-0">
+            <img src="imagenes/camarones1.jpg" alt="Plato saludable de camarones" loading="lazy" class="w-full h-auto hero-image">
+          </div>
+          <!-- Imagen 2 -->
+          <div class="w-full flex-shrink-0">
+            <img src="imagenes/ensalada1.jpg" alt="Ensalada nutritiva" loading="lazy" class="w-full h-auto hero-image">
+          </div>
+          <!-- Imagen 3 -->
+          <div class="w-full flex-shrink-0">
+            <img src="imagenes/desayuno1.jpg" alt="Desayuno saludable" loading="lazy" class="w-full h-auto hero-image">
+          </div>
+          <!-- Imagen 4 -->
+          <div class="w-full flex-shrink-0">
+            <img src="imagenes/smoothie1.jpg" alt="Smoothie nutritivo" loading="lazy" class="w-full h-auto hero-image">
+          </div>
+        </div>
+        
+        <!-- Indicadores -->
+        <div class="absolute bottom-4 left-0 right-0 flex justify-center space-x-2">
+          <button class="carousel-indicator w-3 h-3 rounded-full bg-white bg-opacity-50 focus:outline-none" data-index="0"></button>
+          <button class="carousel-indicator w-3 h-3 rounded-full bg-white bg-opacity-50 focus:outline-none" data-index="1"></button>
+          <button class="carousel-indicator w-3 h-3 rounded-full bg-white bg-opacity-50 focus:outline-none" data-index="2"></button>
+          <button class="carousel-indicator w-3 h-3 rounded-full bg-white bg-opacity-50 focus:outline-none" data-index="3"></button>
+        </div>
+        
+        <!-- Flechas de navegación -->
+        <button id="carousel-prev" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-50 text-primary-500 rounded-full w-8 h-8 flex items-center justify-center hover:bg-opacity-75 transition">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="carousel-next" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-white bg-opacity-50 text-primary-500 rounded-full w-8 h-8 flex items-center justify-center hover:bg-opacity-75 transition">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Intermedio -->
+  <section class="py-12 bg-gradient-to-r from-primary-400 to-primary-600 text-white text-center">
+    <div class="max-w-3xl mx-auto px-6">
+      <h3 class="text-2xl font-bold mb-4">¿Lista para transformar tu alimentación?</h3>
+      <p class="mb-6">Agenda hoy mismo tu consulta inicial con 20% de descuento</p>
+      <a href="https://wa.me/526634109708" target="_blank" class="bg-white text-primary-500 px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-gray-100 transition">
+        🎁 Quiero mi descuento especial
+      </a>
+    </div>
+  </section>
+
+  <!-- Sobre mí -->
+  <section id="sobre-mi" class="py-16 bg-white">
+    <div class="container mx-auto flex flex-col md:flex-row items-center gap-8 px-6">
+      <div class="relative">
+        <img src="imagenes/foto-yohanna.jpg" alt="Nutrióloga Yohanna Cárdenas" loading="lazy" class="w-48 h-48 md:w-56 md:h-56 rounded-full border-4 border-primary-200 object-cover shadow-lg">
+        <span class="absolute -bottom-2 -right-2 bg-primary-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Certificada</span>
+      </div>
+      <div class="md:w-2/3">
+        <h2 class="text-3xl font-bold mb-4 text-primary-700">Sobre mí</h2>
+        <p class="mb-4 text-gray-700 leading-relaxed">
+          ¡Hola! Soy <strong class="text-primary-500">Yohanna Cárdenas Rocha</strong>, nutrióloga certificada por la Universidad de México con más de 8 años de experiencia ayudando a personas a mejorar su salud, energía y calidad de vida con planes alimenticios <strong>personalizados y sostenibles</strong>.
+        </p>
+        <p class="mb-4 text-gray-700 leading-relaxed">
+          Mi enfoque se basa en la nutrición holística, considerando no solo lo que comes, sino también tus hábitos, emociones y estilo de vida para crear cambios duraderos.
+        </p>
+        <div class="bg-primary-50 p-4 rounded-lg border border-primary-200">
+          <p class="text-primary-700 font-semibold"><i class="fas fa-graduation-cap text-primary-500 mr-2"></i> Especializada en nutrición clínica y deportiva</p>
+          <p class="text-primary-700 font-semibold mt-2"><i class="fas fa-award text-primary-500 mr-2"></i> Miembro de la Asociación Mexicana de Nutriología</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 bg-primary-50">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold text-primary-700 mb-4">Mis Servicios</h2>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">Ofrezco programas personalizados adaptados a tus necesidades y objetivos específicos</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="bg-primary-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+            <i class="fas fa-utensils text-primary-500 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Consulta Inicial</h3>
+          <p class="text-gray-600 mb-2"><span class="text-primary-500 font-bold">$800 MXN</span></p>
+          <p class="text-gray-600 mb-4">Evaluación completa, análisis corporal, historial clínico y plan alimenticio inicial.</p>
+          <a href="https://wa.me/526634109708" target="_blank" class="inline-block bg-primary-300 text-white px-4 py-2 rounded-lg font-semibold hover:bg-primary-400 transition">Agendar</a>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="bg-primary-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+            <i class="fas fa-laptop-medical text-primary-500 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Plan Personalizado</h3>
+          <p class="text-gray-600 mb-2"><span class="text-primary-500 font-bold">$1,200 MXN</span></p>
+          <p class="text-gray-600 mb-4">Plan detallado según tus gustos, horarios y necesidades con recetas incluidas.</p>
+          <a href="https://wa.me/526634109708" target="_blank" class="inline-block bg-primary-300 text-white px-4 py-2 rounded-lg font-semibold hover:bg-primary-400 transition">Solicitar</a>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition transform hover:-translate-y-1">
+          <div class="bg-primary-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+            <i class="fas fa-calendar-check text-primary-500 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Seguimiento Mensual</h3>
+          <p class="text-gray-600 mb-2"><span class="text-primary-500 font-bold">$600 MXN</span></p>
+          <p class="text-gray-600 mb-4">Ajustes al plan, mediciones y apoyo continuo para mantener tus resultados.</p>
+          <a href="https://wa.me/526634109708" target="_blank" class="inline-block bg-primary-300 text-white px-4 py-2 rounded-lg font-semibold hover:bg-primary-400 transition">Continuar</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog/Consejos -->
+  <section id="blog" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-8 text-primary-700">Consejos de Nutrición</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <article class="border border-gray-200 rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+          <img src="imagenes/desayunoportada.png" alt="Alimentos saludables" loading="lazy" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-primary-700">5 desayunos saludables para empezar el día</h3>
+            <p class="text-gray-600 mb-4">Ideas rápidas y nutritivas para tener energía toda la mañana sin complicaciones.</p>
+            <a href="desayunos-saludables.html" class="text-primary-500 font-semibold hover:underline flex items-center">
+              Leer más <i class="fas fa-arrow-right ml-2 text-sm"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="border border-gray-200 rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+          <img src="imagenes/hidratacionportada.jpg" alt="Hidratación" loading="lazy" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-primary-700">La importancia de la hidratación</h3>
+            <p class="text-gray-600 mb-4">Cómo calcular tu necesidad de agua y trucos para beber más durante el día.</p>
+            <a href="importancia-hidratacion.html" class="text-primary-500 font-semibold hover:underline flex items-center">
+              Leer más <i class="fas fa-arrow-right ml-2 text-sm"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="border border-gray-200 rounded-lg overflow-hidden shadow hover:shadow-lg transition">
+          <img src="imagenes/Guiapermercado.jpg" alt="Compra saludable" loading="lazy" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2 text-primary-700">Guía para el supermercado saludable</h3>
+            <p class="text-gray-600 mb-4">Qué buscar y qué evitar en cada pasillo para llenar tu despensa de opciones nutritivas.</p>
+            <a href="supermercado-saludable.html" class="text-primary-500 font-semibold hover:underline flex items-center">
+              Leer más <i class="fas fa-arrow-right ml-2 text-sm"></i>
+            </a>
+          </div>
+        </article>
+
+      </div>
+      <div class="text-center mt-8">
+        <a href="consejos/" class="inline-block bg-primary-300 text-white px-6 py-3 rounded-lg text-lg font-semibold shadow hover:bg-primary-400 transition">
+          Ver todos los consejos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="py-16 bg-primary-50 px-6">
+    <div class="container mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-8 text-primary-700">Historias de Éxito</h2>
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden testimonial-card">
+          <div class="flex items-center p-6">
+            <img src="imagenes/testimonio1.jpg" alt="María G." class="w-16 h-16 rounded-full mr-4 border-2 border-primary-300">
+            <div>
+              <strong class="text-primary-700 text-lg">María G.</strong>
+              <p class="text-sm text-gray-500">Perdió 8kg en 3 meses</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <p class="italic text-gray-700 mb-4">"Antes de conocer a Yohanna probé muchas dietas que no funcionaban. Con su plan personalizado logré bajar 8 kilos en 3 meses de forma saludable y ahora tengo más energía para mis actividades diarias. Lo mejor es que no paso hambre y disfruto lo que como."</p>
+            <div class="flex text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden testimonial-card">
+          <div class="flex items-center p-6">
+            <img src="imagenes/testimonio2.jpg" alt="Carlos P." class="w-16 h-16 rounded-full mr-4 border-2 border-primary-300">
+            <div>
+              <strong class="text-primary-700 text-lg">Carlos P.</strong>
+              <p class="text-sm text-gray-500">Mejoró su rendimiento deportivo</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <p class="italic text-gray-700 mb-4">"Como deportista amateur, necesitaba un plan que mejorara mi rendimiento. Yohanna creó un programa perfecto para mis entrenamientos. En 2 meses bajé mi grasa corporal y aumenté mi resistencia. Me encantó que el plan fuera fácil de seguir y adaptado a lo que me gusta comer. ¡Resultados reales!"</p>
+            <div class="flex text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden testimonial-card">
+          <div class="flex items-center p-6">
+            <img src="imagenes/testimonio3.jpg" alt="Ana L." class="w-16 h-16 rounded-full mr-4 border-2 border-primary-300">
+            <div>
+              <strong class="text-primary-700 text-lg">Ana L.</strong>
+              <p class="text-sm text-gray-500">Controló su diabetes</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <p class="italic text-gray-700 mb-4">"Después de mi diagnóstico de diabetes tipo 2, Yohanna me ayudó a entender cómo alimentarme correctamente. En 4 meses mis niveles de glucosa mejoraron significativamente y mi médico redujo mi medicación. Su enfoque profesional y su calidez humana hacen la diferencia."</p>
+            <div class="flex text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden testimonial-card">
+          <div class="flex items-center p-6">
+            <img src="imagenes/testimonio4.jpg" alt="Roberto M." class="w-16 h-16 rounded-full mr-4 border-2 border-primary-300">
+            <div>
+              <strong class="text-primary-700 text-lg">Roberto M.</strong>
+              <p class="text-sm text-gray-500">Cambió sus hábitos</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6">
+            <p class="italic text-gray-700 mb-4">"No se trataba solo de perder peso, sino de cambiar mi relación con la comida. Yohanna me enseñó a comer conscientemente y a disfrutar alimentos más saludables. He mantenido mi peso ideal por más de un año gracias a las herramientas que me dio. ¡La mejor inversión en mi salud!"</p>
+            <div class="flex text-yellow-400">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="max-w-4xl mx-auto bg-primary-50 rounded-lg shadow-lg overflow-hidden">
+        <div class="md:flex">
+          <div class="md:w-1/2 bg-gradient-to-b from-primary-500 to-primary-600 text-white p-8">
+            <h2 class="text-3xl font-bold mb-4">Contacto</h2>
+            <p class="mb-6">Estoy aquí para ayudarte en tu camino hacia una vida más saludable.</p>
+            
+            <div class="mb-6">
+              <h3 class="text-xl font-bold mb-2">Información de contacto</h3>
+              <p class="flex items-center mb-2">
+                <i class="fas fa-phone-alt mr-3"></i> <a href="tel:+526634109708" class="hover:underline">+52 663 4109 708</a>
+              </p>
+              <p class="flex items-center mb-2">
+                <i class="fas fa-envelope mr-3"></i> <a href="mailto:hola@tudominio.com" class="hover:underline">hola@tudominio.com</a>
+              </p>
+              <p class="flex items-center">
+                <i class="fas fa-map-marker-alt mr-3"></i> Consultorio en [Tu ciudad], México
+              </p>
+            </div>
+            
+            <div>
+              <h3 class="text-xl font-bold mb-2">Horario de atención</h3>
+              <p class="mb-1">Lunes a Viernes: 9:00 am - 6:00 pm</p>
+              <p>Sábados: 10:00 am - 2:00 pm</p>
+            </div>
+          </div>
+          
+          <div class="md:w-1/2 p-8">
+            <h3 class="text-2xl font-bold mb-6 text-primary-700">Ubicación</h3>
+            
+            <!-- Mapa de Google Maps Responsive -->
+            <div class="map-container mb-6 rounded-lg overflow-hidden shadow-md">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d32.522344!2d-117.020065!3d32.522344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDAwJzAwLjAiTiA4McKwMDAnMDAuMCJX!5e0!3m2!1ses!2smx!4v1620000000000!5m2!1ses!2smx" 
+                class="map-iframe"
+                allowfullscreen="" 
+                loading="lazy"
+                title="Ubicación del consultorio de Nutrióloga Yohanna Cárdenas">
+              </iframe>
+            </div>
+            <p class="text-sm text-center mb-6 text-gray-600">
+              <i class="fas fa-map-marker-alt text-primary-500 mr-1"></i> 
+              [Dirección exacta de tu consultorio, Colonia, Ciudad, Estado, Código Postal]
+            </p>
+            
+            <h3 class="text-2xl font-bold mb-4 text-primary-700">Envía un mensaje</h3>
+            <form id="formContacto">
+              <div class="mb-4">
+                <label for="nombre" class="block text-gray-700 mb-2">Nombre completo</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" required class="w-full p-3 border rounded focus:ring-2 focus:ring-primary-500 focus:border-primary-500">
+              </div>
+              <div class="mb-4">
+                <label for="email" class="block text-gray-700 mb-2">Correo electrónico</label>
+                <input type="email" id="email" placeholder="Tu correo" required class="w-full p-3 border rounded focus:ring-2 focus:ring-primary-500 focus:border-primary-500">
+              </div>
+              <div class="mb-4">
+                <label for="servicio" class="block text-gray-700 mb-2">Servicio de interés</label>
+                <select id="servicio" class="w-full p-3 border rounded focus:ring-2 focus:ring-primary-500 focus:border-primary-500">
+                  <option value="">Selecciona un servicio</option>
+                  <option value="consulta">Consulta inicial</option>
+                  <option value="plan">Plan alimenticio</option>
+                  <option value="seguimiento">Seguimiento mensual</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+              <div class="mb-4">
+                <label for="mensaje" class="block text-gray-700 mb-2">Mensaje</label>
+                <textarea id="mensaje" rows="3" placeholder="Tu mensaje o solicitud de cita" required class="w-full p-3 border rounded focus:ring-2 focus:ring-primary-500 focus:border-primary-500"></textarea>
+              </div>
+              <button type="submit" class="w-full bg-primary-300 text-white p-3 rounded-lg font-semibold hover:bg-primary-400 transition">
+                Enviar mensaje <i class="fas fa-paper-plane ml-2"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary-700 text-white py-8">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center space-x-3">
+            <img src="imagenes/logo1.png" alt="Logo Nutrióloga Yohanna" class="w-12 h-12 rounded-full border-2 border-white shadow-lg">
+            <h2 class="text-xl font-bold">Nutrióloga Yohanna Cárdenas Rocha</h2>
+          </div>
+          <p class="mt-2 text-sm text-primary-200">Nutrición personalizada para una vida saludable</p>
+        </div>
+        
+        <div class="flex space-x-6 mb-6 md:mb-0">
+          <a href="https://www.facebook.com/profile.php?id=61563150951817" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com/yoha_vida_saludable/" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/526634109708" target="_blank" class="text-2xl hover:text-primary-300 transition">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+        
+        <div class="text-center md:text-right">
+          <p class="text-sm">&copy; 2025 Nutrióloga Yohanna Cárdenas Rocha</p>
+          <p class="text-xs text-primary-200 mt-1">Todos los derechos reservados</p>
+        </div>
+      </div>
+      
+      <div class="border-t border-primary-600 mt-6 pt-6 text-center">
+        <div class="flex justify-center space-x-6 mb-4">
+          <img src="imagenes/logo-asociacion1.png" alt="Asociación Mexicana de Nutriología" class="h-10">
+          <img src="imagenes/logo-certificacion.png" alt="Certificación Internacional" class="h-10">
+        </div>
+        <p class="text-xs text-primary-200">Nutrióloga certificada y miembro de asociaciones profesionales</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/526634109708" target="_blank" class="fixed bottom-6 right-6 bg-primary-500 rounded-full p-4 shadow-xl hover:bg-primary-600 transition transform hover:scale-110">
+    <i class="fab fa-whatsapp text-white text-3xl"></i>
+    <span class="absolute -top-2 -right-2 bg-accent-500 text-white text-xs font-bold px-2 py-1 rounded-full">¡Hola!</span>
+  </a>
+
+  <!-- Scripts -->
+  <script>
+    // Menú móvil
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    
+    // Carrusel Hero
+    document.addEventListener('DOMContentLoaded', function() {
+      const carousel = document.getElementById('hero-carousel');
+      const items = carousel.querySelectorAll('div');
+      const indicators = document.querySelectorAll('.carousel-indicator');
+      const prevBtn = document.getElementById('carousel-prev');
+      const nextBtn = document.getElementById('carousel-next');
+      
+      let currentIndex = 0;
+      const totalItems = items.length;
+      let intervalId;
+      
+      // Función para mover el carrusel
+      function moveToIndex(index) {
+        if (index < 0) index = totalItems - 1;
+        if (index >= totalItems) index = 0;
+        
+        currentIndex = index;
+        carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+        
+        // Actualizar indicadores
+        indicators.forEach((indicator, i) => {
+          if (i === currentIndex) {
+            indicator.classList.remove('bg-opacity-50');
+            indicator.classList.add('bg-opacity-100', 'bg-white');
+          } else {
+            indicator.classList.add('bg-opacity-50');
+            indicator.classList.remove('bg-opacity-100', 'bg-white');
+          }
+        });
+      }
+      
+      // Auto-avance cada 5 segundos
+      function startAutoPlay() {
+        intervalId = setInterval(() => {
+          moveToIndex(currentIndex + 1);
+        }, 5000);
+      }
+      
+      // Iniciar autoplay
+      startAutoPlay();
+      
+      // Pausar autoplay al interactuar
+      carousel.addEventListener('mouseenter', () => {
+        clearInterval(intervalId);
+      });
+      
+      carousel.addEventListener('mouseleave', startAutoPlay);
+      
+      // Event listeners para botones
+      prevBtn.addEventListener('click', () => {
+        moveToIndex(currentIndex - 1);
+        clearInterval(intervalId);
+        startAutoPlay();
+      });
+      
+      nextBtn.addEventListener('click', () => {
+        moveToIndex(currentIndex + 1);
+        clearInterval(intervalId);
+        startAutoPlay();
+      });
+      
+      // Event listeners para indicadores
+      indicators.forEach(indicator => {
+        indicator.addEventListener('click', () => {
+          const index = parseInt(indicator.getAttribute('data-index'));
+          moveToIndex(index);
+          clearInterval(intervalId);
+          startAutoPlay();
+        });
+      });
+      
+      // Inicializar primer indicador como activo
+      indicators[0].classList.remove('bg-opacity-50');
+      indicators[0].classList.add('bg-opacity-100', 'bg-white');
+    });
+    
+    // Formulario de contacto
+    document.getElementById('formContacto').addEventListener('submit', function (e) {
+      e.preventDefault();
+      let nombre = document.getElementById('nombre').value;
+      let email = document.getElementById('email').value;
+      let servicio = document.getElementById('servicio').value;
+      let mensaje = document.getElementById('mensaje').value;
+      let numero = "526634109708";
+      
+      let texto = `Hola, soy ${nombre} (${email}).%0A%0A`;
+      texto += `Servicio de interés: ${servicio}%0A%0A`;
+      texto += `Mensaje:%0A${mensaje}`;
+      
+      window.open(`https://wa.me/${numero}?text=${texto}`, '_blank');
+      
+      // Opcional: Resetear formulario
+      this.reset();
+    });
+    
+    // Smooth scrolling para anclas
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+        
+        // Cerrar menú móvil si está abierto
+        if (!mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
